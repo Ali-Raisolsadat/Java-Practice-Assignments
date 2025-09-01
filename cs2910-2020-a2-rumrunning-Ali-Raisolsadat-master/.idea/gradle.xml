@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/cs2910-2020-a2-rumrunning-Ali-Raisolsadat-master" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/cs2910-2020-a2-rumrunning-Ali-Raisolsadat-master" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
